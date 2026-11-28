@@ -96,7 +96,7 @@
                 "id": 30029712,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-23T11:54:07Z",
+                "last_commit": "2026-11-28T22:41:54Z",
                 "open_issues": 33,
                 "owner": "cliffe",
                 "repo": "SecGen",
@@ -130,7 +130,7 @@
                 "open_issues": 68,
                 "owner": "moloch--",
                 "repo": "RootTheBox",
-                "stars": 1144,
+                "stars": 1145,
                 "topics": [
                   "ctf",
                   "scoring-engine",
@@ -401,10 +401,10 @@
                 "language": "Ruby",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:00:03Z",
-                "open_issues": 599,
+                "open_issues": 602,
                 "owner": "rapid7",
                 "repo": "metasploit-framework",
-                "stars": 39692,
+                "stars": 39698,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -427,7 +427,7 @@
                 "open_issues": 48,
                 "owner": "mishoo",
                 "repo": "UglifyJS",
-                "stars": 13366,
+                "stars": 13367,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:18.849Z"
@@ -461,7 +461,7 @@
                 "open_issues": 37,
                 "owner": "bettercap",
                 "repo": "bettercap",
-                "stars": 20370,
+                "stars": 20371,
                 "topics": [
                   "ble",
                   "deauthentication-attack",
@@ -531,7 +531,7 @@
                 "open_issues": 10,
                 "owner": "RsaCtfTool",
                 "repo": "RsaCtfTool",
-                "stars": 7230,
+                "stars": 7231,
                 "topics": [
                   "cryptography",
                   "rsa",
@@ -695,7 +695,7 @@
                 "open_issues": 529,
                 "owner": "openwall",
                 "repo": "john",
-                "stars": 13972,
+                "stars": 13975,
                 "topics": [
                   "assembler",
                   "c",
@@ -733,7 +733,7 @@
                 "open_issues": 41,
                 "owner": "lanjelot",
                 "repo": "patator",
-                "stars": 3951,
+                "stars": 3952,
                 "topics": [
                   "brute-force",
                   "pentest"
@@ -790,7 +790,7 @@
                 "open_issues": 121,
                 "owner": "Gallopsled",
                 "repo": "pwntools",
-                "stars": 13897,
+                "stars": 13902,
                 "topics": [
                   "assembly",
                   "bsd",
@@ -831,7 +831,7 @@
                 "open_issues": 15,
                 "owner": "JonathanSalwan",
                 "repo": "ROPgadget",
-                "stars": 4524,
+                "stars": 4525,
                 "topics": [
                   "binary-exploitation",
                   "reverse-engineering",
@@ -879,7 +879,7 @@
                 "open_issues": 2,
                 "owner": "david942j",
                 "repo": "one_gadget",
-                "stars": 2368,
+                "stars": 2370,
                 "topics": [
                   "ctf",
                   "exploit",
@@ -1074,7 +1074,7 @@
                 "open_issues": 6,
                 "owner": "snovvcrash",
                 "repo": "usbrip",
-                "stars": 1181,
+                "stars": 1180,
                 "topics": [
                   "forensics",
                   "security",
@@ -1150,7 +1150,7 @@
                 "open_issues": 415,
                 "owner": "robertdavidgraham",
                 "repo": "masscan",
-                "stars": 26190,
+                "stars": 26192,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:18.849Z"
@@ -1171,7 +1171,7 @@
                 "open_issues": 14,
                 "owner": "htrgouvea",
                 "repo": "nipe",
-                "stars": 2415,
+                "stars": 2416,
                 "topics": [
                   "anonymity",
                   "anonymize",
@@ -1206,10 +1206,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T22:02:06Z",
-                "open_issues": 473,
+                "open_issues": 474,
                 "owner": "skylot",
                 "repo": "jadx",
-                "stars": 52070,
+                "stars": 52084,
                 "topics": [
                   "android",
                   "decompiler",
@@ -1231,11 +1231,11 @@
                 "id": 4869294,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T23:21:46Z",
-                "open_issues": 800,
+                "last_commit": "2026-11-28T16:03:54Z",
+                "open_issues": 801,
                 "owner": "radareorg",
                 "repo": "radare2",
-                "stars": 25522,
+                "stars": 25528,
                 "topics": [
                   "binary-analysis",
                   "c",
@@ -1267,7 +1267,7 @@
                 "open_issues": 103,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14754,
+                "stars": 14756,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:18.849Z"
@@ -1284,11 +1284,11 @@
                 "id": 32944298,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T00:30:48Z",
-                "open_issues": 52,
+                "last_commit": "2026-11-28T21:42:22Z",
+                "open_issues": 51,
                 "owner": "Z3Prover",
                 "repo": "z3",
-                "stars": 13005,
+                "stars": 13009,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:18.849Z"
@@ -1305,11 +1305,11 @@
                 "id": 31181767,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T16:14:52Z",
+                "last_commit": "2026-11-28T02:34:32Z",
                 "open_issues": 214,
                 "owner": "pwndbg",
                 "repo": "pwndbg",
-                "stars": 11254,
+                "stars": 11257,
                 "topics": [
                   "binary-ninja",
                   "capture-the-flag",
@@ -1375,11 +1375,11 @@
                 "id": 40328394,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-27T23:20:44Z",
-                "open_issues": 828,
+                "last_commit": "2026-11-28T06:46:34Z",
+                "open_issues": 827,
                 "owner": "angr",
                 "repo": "angr",
-                "stars": 9426,
+                "stars": 9436,
                 "topics": [
                   "analysis",
                   "angr",
@@ -1404,7 +1404,7 @@
                 "open_issues": 16,
                 "owner": "hugsy",
                 "repo": "gef",
-                "stars": 8454,
+                "stars": 8455,
                 "topics": [
                   "binary-ninja",
                   "ctf",
@@ -1445,7 +1445,7 @@
                 "open_issues": 5,
                 "owner": "androguard",
                 "repo": "androguard",
-                "stars": 6464,
+                "stars": 6466,
                 "topics": [
                   "android",
                   "dalvik",
@@ -1473,7 +1473,7 @@
                 "open_issues": 76,
                 "owner": "longld",
                 "repo": "peda",
-                "stars": 6173,
+                "stars": 6172,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:18.849Z"
@@ -1494,7 +1494,7 @@
                 "open_issues": 48,
                 "owner": "JonathanSalwan",
                 "repo": "Triton",
-                "stars": 4386,
+                "stars": 4387,
                 "topics": [
                   "binary-analysis",
                   "binary-translation",
@@ -1527,7 +1527,7 @@
                 "open_issues": 7,
                 "owner": "korcankaraokcu",
                 "repo": "PINCE",
-                "stars": 3158,
+                "stars": 3159,
                 "topics": [
                   "assembler",
                   "cheat-engine",
@@ -1643,7 +1643,7 @@
                 "open_issues": 33,
                 "owner": "fkie-cad",
                 "repo": "cwe_checker",
-                "stars": 1365,
+                "stars": 1366,
                 "topics": [
                   "binary-analysis",
                   "cwe",
@@ -1958,7 +1958,7 @@
                 "open_issues": 14,
                 "owner": "sqlmapproject",
                 "repo": "sqlmap",
-                "stars": 39066,
+                "stars": 39073,
                 "topics": [
                   "api-security",
                   "appsec",
@@ -1991,7 +1991,7 @@
                 "id": 32572504,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T15:56:44Z",
+                "last_commit": "2026-11-28T06:40:00Z",
                 "open_issues": 0,
                 "owner": "commixproject",
                 "repo": "commix",
@@ -2027,7 +2027,7 @@
                 "open_issues": 2033,
                 "owner": "andresriancho",
                 "repo": "w3af",
-                "stars": 4915,
+                "stars": 4913,
                 "topics": [
                   "appsec",
                   "cross-site-scripting",
@@ -2104,7 +2104,7 @@
                 "open_issues": 29,
                 "owner": "mandiant",
                 "repo": "flare-vm",
-                "stars": 9373,
+                "stars": 9374,
                 "topics": [
                   "flare",
                   "malware-analysis",
@@ -2539,7 +2539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:32:27.581Z",
+    "last_updated": "2026-11-28T22:48:15.705Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of CTF frameworks, libraries, resources and softwares",
@@ -2551,7 +2551,7 @@
       "open_issues": 75,
       "owner": "apsdehal",
       "repo": "awesome-ctf",
-      "stars": 12030,
+      "stars": 12033,
       "topics": [
         "awesome",
         "ctf",
